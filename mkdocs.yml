@@ -63,3 +63,7 @@ nav:
   - AI assistance: ai.md
   - Architecture: architecture.md
   - FAQ: faq.md
+
+# FreeCore "Free apps" button (shared across A-Hackers-Guide sites)
+extra_javascript:
+  - https://a-hackers-guide.github.io/FreeCore/launcher.js
